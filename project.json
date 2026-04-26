@@ -1,0 +1,14 @@
+{
+  "name": "sprint_1c_v2_develop",
+  "type": "unknown",
+  "structure": {
+    "entry_point": null,
+    "routers": null,
+    "models": null,
+    "services": null,
+    "config": null,
+    "static": null,
+    "tests": null
+  },
+  "conventions": {}
+}
