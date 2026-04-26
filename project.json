@@ -1,0 +1,14 @@
+{
+  "name": "patrick-verification-target_20260426_153421",
+  "type": "unknown",
+  "structure": {
+    "entry_point": null,
+    "routers": null,
+    "models": null,
+    "services": null,
+    "config": null,
+    "static": null,
+    "tests": null
+  },
+  "conventions": {}
+}
